@@ -1,6 +1,6 @@
 cask "privli" do
-  version "4.0.1"
-  sha256 "97b07a7dac0bcab23752bebbae1513a036ebc05281daba42b60560cb89622f36"
+  version "4.1.0"
+  sha256 "3a7fdacf61b935bfe21ac104efab9f395d2dee5c9d1c8433ad2ee8880f6c9fef"
 
   url "https://github.com/Local1stDotApp/paste_share_open_source/releases/download/latest/Privli-#{version}-macos-universal.dmg",
       verified: "github.com/Local1stDotApp/paste_share_open_source/"
